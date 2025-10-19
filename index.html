@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>CCNA1 ITNv7 — QCM (tes erreurs uniquement)</title>
+<style>
+  html,body{background:#0b1220;color:#e5e7eb;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0}
+  .wrap{max-width:1000px;margin:24px auto;padding:0 16px}
+  h1{font-size:26px;margin:14px 0}
+  .panel{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#0f172a;border:1px solid #1f2937;border-radius:12px;padding:12px;margin:10px 0}
+  .panel .toggle{display:flex;gap:8px;align-items:center}
+  .meta{display:flex;gap:16px;margin:8px 0;opacity:.85}
+  .q{border:1px solid #1f2937;background:#0f172a;border-radius:12px;padding:14px;margin:14px 0}
+  .qid{font-weight:700;margin-bottom:6px;color:#93c5fd}
+  .qtext{margin:.2rem 0 .6rem 0;line-height:1.4}
+  .opt{display:flex;gap:10px;align-items:start;padding:8px;border-radius:8px}
+  .opt:hover{background:#111827}
+  .controls{display:flex;gap:10px;margin-top:8px}
+  button{background:#2563eb;border:none;color:white;padding:8px 12px;border-radius:10px;cursor:pointer}
+  button.secondary{background:#374151}
+  .res{margin-top:8px;font-weight:600}
+  .exp{display:none;margin-top:8px;opacity:.9;white-space:pre-wrap}
+  .note{opacity:.8;font-size:.95rem;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>CCNA1 ITNv7 — QCM (tes erreurs uniquement)</h1>
+  <p class="note">Tu peux répondre comme d’habitude. Le bouton <b>Valider</b> ne note pas tes choix (pas de clé de correction), 
+  il sert à <b>révéler l'explication</b> de la question (et donc la bonne réponse implicite). 
+  Utilise <b>Voir explication</b> si tu veux l’afficher/cacher sans valider.</p>
+  <div class="panel">
+    <label class="toggle"><input type="checkbox" id="shufQ"> Mélanger les questions</label>
+    <label class="toggle"><input type="checkbox" id="shufA"> Mélanger les réponses</label>
+    <button id="rerender" class="secondary">Relancer l'ordre</button>
+    <div class="meta"><span id="score">Score: 0 / 0</span><span id="progress">Répondu: 0 / 0</span></div>
+  </div>
+  <div id="qroot"></div>
+  <script type="text/plain" id="seed">5. À quoi sert le glissement de fenêtre TCP ?
+
+À mettre fin à une communication une fois la transmission des données complète
+À demander à une source de réduire la vitesse à laquelle elle transmet les données
+À informer une source qu’elle doit retransmettre les données à partir d’un point particulier
+À s’assurer que les segments parviennent à la destination dans l’ordre
+
+Explication: Le mécanisme de glissement de fenêtre TCP permet à un périphérique de destination de demander à une source de ralentir la transmission. Pour ce faire, il réduit la valeur contenue dans le champ de taille de fenêtre du segment. Ce sont les accusés de réception qui servent à demander la retransmission à partir d’un point particulier. Ce sont les numéros d’ordre qui servent à s’assurer que les segments arrivent dans le bon ordre. Enfin, c’est un bit de contrôle FIN qui sert à mettre fin à une session de communication.
+
+8. Quelle caractéristique décrit un cheval de Troie?
+
+logiciel ou code malveillant s’exécutant sur un périphérique final
+l’utilisation d’informations d’identification volées pour accéder à des données privées
+une attaque qui ralentit ou bloque un périphérique ou un service réseau
+un périphérique réseau qui filtre l’accès et le trafic entrant dans un réseau
+
+12. Quel mécanisme est utilisé par un routeur pour empêcher un paquet IPv4 reçu de voyager sans fin sur un réseau ?
+
+
+Il décrémente la valeur du champ TTL de 1 et si le résultat est 0, il rejette le paquet et envoie un message « Time Exceeded » à l’hôte source.
+Il vérifie la valeur du champ TTL et si elle est égale à 0, il rejette le paquet et envoie un message « Destination Unreachable » à l’hôte source.
+Il incrémente la valeur du champ TTL de 1 et si le résultat est 100, il rejette le paquet et envoie un message « Parameter Problem » à l’hôte source.
+Il vérifie la valeur du champ TTL et si elle est égale à 100, il rejette le paquet et envoie un message « Destination Unreachable » à l’hôte source.
+
+13. Quel service est fourni par HTTPS?
+
+Utilise le cryptage pour sécuriser l’échange de texte, d’images graphiques, de sons et de vidéos sur le Web.
+Traduit des noms de domaines (par exemple, cisco.com) en adresses IP
+Permet l’accès à distance aux périphériques et serveurs réseau.
+Utilise le chiffrement pour fournir un accès distant sécurisé aux périphériques et serveurs réseau.
+
+16. Quelle caractéristique décrit le vol d’identité ?
+
+l’utilisation d’identifiants volés pour accéder à des données privées
+logiciel sur un routeur qui filtre le trafic en fonction des adresses IP ou des applications
+logiciel qui identifie les menaces à propagation rapide
+un protocole de tunneling qui fournit aux utilisateurs distants un accès sécurisé au réseau d’une organisation
+
+19. Quelle méthode est utilisée pour gérer l’accès avec gestion des conflits sur un réseau sans fil ?
+
+Classement des priorités
+CSMA/CD
+Passage de jeton
+CSMA/CA
+Explication: La méthode CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance) est utilisée avec la technologie sans fil pour gérer les conflits de supports. La méthode CSMA/CD (Carrier Sense Multiple Access with Collision Detection) est utilisée avec la technologie Ethernet pour gérer les conflits de supports. Le classement des priorités et le passage de jeton ne sont pas utilisés pour le contrôle d’accès au support.
+
+20. Parmi les caractéristiques suivantes, lesquelles sont des caractéristiques du processus CSMA/CD ? (Choisissez trois réponses.)
+
+Un signal d’encombrement indique que la collision de paquets a été résolue et que le support n’est plus occupé.
+Tous les périphériques d’un segment ont accès aux données transitant par le support réseau.
+Les périphériques peuvent se voir attribuer une priorité de transmission supérieure.
+Suite à la détection d’une collision, les hôtes peuvent tenter de reprendre leur transmission après un délai aléatoire.
+Le périphérique doté d’un jeton électronique est le seul autorisé à transmettre des données après une collision.
+Un périphérique est à l’écoute du support et attend qu’il ne soit plus occupé pour pouvoir transmettre ses données.
+Explique: Le processus Carrier Sense Multiple Access/Collision Detection (CSMA/CD) est un mécanisme de contrôle d’accès multimédia basé sur la contention utilisé sur les réseaux d’accès multimédia partagés, tels qu’Ethernet. Lorsqu’un appareil a besoin de transmettre des données, il écoute et attend que le support soit disponible (silencieux), puis il enverra des données. Si deux appareils transmettent en même temps, une collision se produira. Les deux appareils détecteront la collision sur le réseau. Lorsqu’un appareil détecte une collision, il arrête le processus de transmission des données, attend un temps aléatoire, puis réessaye.
+
+25. Quelles sont les deux informations affichées dans la sortie de la commande show ip interface brief ? (Choisissez deux réponses.)
+
+Adresses IP
+description des interfaces
+Adresses MAC
+adresses de saut suivant
+Statuts de la couche 1
+Paramètres de vitesse et de duplex
+Explique: La commande show ip interface brief affiche l’adresse IP de chaque interface, ainsi que l’état opérationnel des interfaces au niveau de la couche 1 et de la couche 2. Afin de voir l’interface descriptions et paramètres de vitesse et de duplex, utilisez la commande show running-config interface. Les adresses de saut suivant sont affichées dans la table de routage avec la commande show ip route, et l’adresse MAC d’une interface peut être vue avec la commande show interfaces.
+
+27. Examinez l’illustration. Associez les réseaux aux adresses IP et aux préfixes capables de répondre aux exigences d’adressage d’hôte utilisable pour chaque réseau. (Les options ne doivent pas être toutes utilisées.)
+
+CCNA 1 ITN (Version 7.00) - Examen final ITNv7 Réponses Français 38
+CCNA 1 ITN (Version 7.00) – Examen final ITNv7 Réponses Français 38
+
+
+
+Explique: Le réseau A doit utiliser 192.168.0.128 /25, ce qui donne 128 adresses d’hôte.
+Le réseau B doit utiliser 192.168.0.0 /26, ce qui donne 64 adresses d’hôte.
+Le réseau C doit utiliser 192.168.0.96 /27, ce qui donne 32 adresses d’hôtes.
+Le réseau D doit utiliser 192.168.0.80/30, ce qui donne 4 adresses d’hôte.
+
+29. Les utilisateurs se plaignent de délais allongés lors de l’authentification et de l’accès aux ressources réseau à certains moments de la semaine. Quel type d’information les ingénieurs réseau doivent-ils vérifier pour savoir si cette situation s’inscrit dans un comportement normal du réseau ?
+
+Les enregistrements et messages syslog
+Le résultat de la commande debug et les captures de paquets
+Les performances de référence du réseau
+Les fichiers de configuration réseau
+
+30. Un groupe de PC Windows se trouvant sur un nouveau sous-réseau a été ajouté à un réseau Ethernet. Lors de tests de connectivité, un technicien découvre que ces ordinateurs peuvent accéder aux ressources du réseau local, mais pas à celles d’Internet. Pour résoudre le problème, le technicien souhaite d’abord vérifier les configurations des adresses IP et du DNS sur les ordinateurs, et la connectivité au routeur local. Quels sont les trois utilitaires et commandes d’interface de ligne de commande Windows qui fourniront les informations nécessaires ? (Choisissez trois réponses.)
+
+telnet
+ipconfig
+tracert
+netsh interface ipv6 show neighbor
+ping
+arp -a
+nslookup
+
+31. Quel type de serveur s’appuie sur des types d’enregistrements tels que A, NS, AAAA et MX pour fournir des services?
+
+DNS
+Web
+fichier
+les e-mails
+
+Explique: Un serveur DNS stocke les enregistrements utilisés pour résoudre les adresses IP en noms d’hôtes. Certains types d’enregistrement DNS sont les suivants :
+A – une adresse IPv4 de périphérique final
+NS – un serveur de noms faisant autorité
+AAAA – une adresse IPv6 de périphérique final
+MX – un enregistrement d’échange de courrier
+
+33. Associez les caractéristiques aux méthodes de transmission correspondantes. (Les options ne doivent pas être toutes utilisées.)
+
+CCNA 1 ITN (Version 7.00) - Examen final ITNv7 Réponses Français 42
+CCNA 1 ITN (Version 7.00) – Examen final ITNv7 Réponses Français 42
+
+Explique: Un commutateur store-and-forward stocke toujours la trame entière avant la transmission, et vérifie son CRC et la longueur de la trame. Un commutateur direct peut transmettre des trames avant de recevoir le champ d’adresse de destination, présentant ainsi moins de latence qu’un commutateur de stockage et retransmission. Étant donné que la trame peut commencer à être transmise avant d’être complètement reçue, le commutateur peut transmettre une trame corrompue ou incomplète. Toutes les méthodes de transfert nécessitent un commutateur de couche 2 pour transférer les trames de diffusion.
+
+34. Quelles propositions relatives aux adresses IP et MAC dans le cadre de la transmission des données si NAT n’est pas impliquée sont exactes ? (Choisissez deux réponses.)
+
+Chaque fois qu’une trame est encapsulée avec une nouvelle adresse MAC de destination, une nouvelle adresse IP de destination est nécessaire.
+Les adresses MAC de destination ne changent jamais dans une trame qui traverse sept routeurs.
+Un paquet qui a traversé quatre routeurs a modifié l’adresse IP de destination quatre fois.
+Les adresses IP de destination d’un en-tête de paquet restent les mêmes tout au long du chemin vers un hôte cible.
+Les adresses MAC source et de destination ont une signification locale et changent chaque fois qu’une trame passe d’un réseau local à un autre.
+
+35. Associez les fonctionnalités aux catégories (Les propositions ne doivent pas être toutes utilisées.)
+
+CCNA 1 ITN (Version 7.00) - Examen final ITNv7 Réponses Français 43
+CCNA 1 ITN (Version 7.00) – Examen final ITNv7 Réponses Français 43
+
+36. Quel avantage présente l’utilisation du cloud computing dans les réseaux ?
+
+Les utilisateurs finaux sont libres d’utiliser leurs propres outils pour accéder aux informations de l’entreprise et communiquer au sein de leur réseau.
+Les technologies sont intégrées à des appareils que l’on utilise tous les jours pour qu’ils puissent se connecter à d’autres terminaux, ce qui les rend plus intelligents ou automatisés.
+L’entreprise améliore les capacités de son réseau sans investissement supplémentaire dans une infrastructure, du personnel ou des logiciels.
+Un réseau domestique utilise le câblage électrique existant pour se connecter aux terminaux du réseau à partir d’une simple prise de courant, ce qui permet d’économiser sur les coûts d’installation de câbles de données.
+
+37. Quelles sont les fonctions d’ARP ? (Choisissez deux réponses.)
+
+Lorsqu’un hôte encapsule un paquet dans une trame, il fait référence à la table des adresses MAC pour déterminer le mappage des adresses IP en adresses MAC.
+Si le périphérique qui reçoit une requête ARP dispose d’une adresse IPv4 de destination, il renvoie une réponse ARP.
+Si un hôte est prêt à envoyer un paquet à un périphérique de destination locale et qu’il dispose de l’adresse IP mais pas l’adresse MAC de la destination, il génère une diffusion ARP.
+Si aucun périphérique ne répond à la requête ARP, le noeud d’origine diffuse le paquet de données à tous les périphériques du segment de réseau.
+Une requête ARP est envoyée à tous les périphériques du réseau local Ethernet et contient l’adresse IP de l’hôte de destination et son adresse MAC de multidiffusion.
+
+39. Reportez-vous à l’illustration. Si PC1 envoie un paquet à PC2 et que le routage a été configuré entre les deux routeurs, que fait R1 de l’en-tête de trame Ethernet intégré par PC1 ?
+
+CCNA 1 ITN (Version 7.00) - Examen final ITNv7 Réponses Français 49
+CCNA 1 ITN (Version 7.00) – Examen final ITNv7 Réponses Français 49
+
+Rien, puisque le routeur est associé à une route vers le réseau de destination
+Ouvrir l’en-tête et l’utiliser pour déterminer si les données sont à envoyer ou non à S0/0/0
+Supprimer l’en-tête Ethernet et configurer un nouvel en-tête de couche 2 avant de l’envoyer à S0/0/0
+Ouvrir l’en-tête et remplacer l’adresse MAC de destination par une nouvelle adresse
+Explique: Lorsque PC1 forme les différents en-têtes attachés aux données, l’un de ces en-têtes est l’en-tête de couche 2. Étant donné que PC1 se connecte à un réseau Ethernet, un en-tête Ethernet est utilisé. L’adresse MAC source sera l’adresse MAC de PC1 et l’adresse MAC de destination sera celle de G0/0 sur R1. Lorsque R1 obtient ces informations, le routeur supprime l’en-tête de couche 2 et en crée un nouveau pour le type de réseau sur lequel les données seront placées (la liaison série).
+
+43. Quel scénario décrit une fonction fournie par la couche transport ?
+
+Un employé d’une entreprise accède à un serveur Web situé sur un réseau d’entreprise. La couche transport formate l’écran afin que la page Web s’affiche correctement quel que soit le périphérique utilisé pour accéder au site Web.
+Un étudiant regarde un petit film sur le Web avec le son activé. Le film et le son sont codés dans l’en-tête de la couche transport.
+Un étudiant a deux fenêtres de navigateur Web ouvertes pour accéder à deux sites Web. La couche transport s’assure que la page Web appropriée est envoyée vers la fenêtre de navigateur appropriée.
+Un étudiant utilise un téléphone VoIP d’une salle de classe pour appeler chez lui. L’identifiant unique stocké dans le téléphone est une adresse de couche transport utilisée pour contacter un autre périphérique réseau sur le même réseau.
+
+Explique: Les numéros de port source et de destination sont utilisés pour identifier l’application et la fenêtre correctes au sein de cette application.
+
+47. Quelle est la conséquence de la configuration d’un routeur avec la commande de configuration globale ipv6 unicast-routing ?​
+
+Les interfaces de routeur activées IPv6 commencent à envoyer des messages d’annonces de routeur ICMPv6.
+Il crée statiquement une adresse monodiffusion globale sur ce routeur.​
+Toutes les interfaces du routeur seront automatiquement activées.
+Chaque interface de routeur génère une adresse link-local IPv6.
+
+48. Reportez-vous à l’illustration.Hôte B sur le sous-réseau Enseignants transmet un paquet à l’hôte D sur le sous-réseau Students. Quelles adresses de couche 2 et de couche 3 sont contenues dans les PDU qui sont transmises de l’hôte B au routeur?
+
+CCNA 1 ITN (Version 7.00) - Examen final ITNv7 Réponses Français 53
+CCNA 1 ITN (Version 7.00) – Examen final ITNv7 Réponses Français 53
+
+Adresse de destination de la couche 2 = 00-00-0c-94-36-ab Adresse source de la
+couche 2 = 00-00-0c-94-36-bb Adresse de destination de la
+couche 3 = 172.16.20.200 Adresse source de la
+couche 3 = 172.16.10.200
+
+Adresse de destination de la couche 2 = 00-00-0c-94-36-cd Adresse source de la
+couche 2 = 00-00-0c-94-36-bb Adresse de destination de la
+couche 3 = 172.16.20.99 Adresse source de la
+couche 3 = 172.16.10.200
+
+Adresse de destination de la couche 2 = 00-00-0c-94-36-dd Adresse source de la
+couche 2 = 00-00-0c-94-36-bb Adresse de destination de la
+couche 3 = 172.16.20.200 Adresse source de la
+couche 3 = 172.16.10.200
+
+Adresse de destination de la couche 2 = 00-00-0c-94-36-ab Adresse source de la
+couche 2 = 00-00-0c-94-36-bb Adresse de destination de la
+couche 3 = 172.16.20.200 Adresse source de la
+couche 3 = 172.16.100.200
+
+52. Les protocoles utilisés dans la communication réseau pour transmettre des messages sur un réseau définissent trois conditions de transmission précises. Lesquelles ? (Choisissez trois propositions.)
+
+Le codage des messages
+L’installation du périphérique terminal
+Les caractéristiques des connecteurs
+Les options de remise du message
+La taille du message
+La sélection des supports
+
+53. Quelles sont les deux causes courantes de dégradation du signal lors de l’utilisation du câblage UTP? (Choisissez deux réponses.)
+
+résiliation abusive
+blindage de mauvaise qualité dans le câble
+installation de câbles dans le conduit
+Câble ou connecteurs de mauvaise qualité
+perte de lumière sur de longues distances
+Explique: Lorsqu’il est mal terminé, chaque câble est une source potentielle de dégradation des performances de la couche physique.
+
+55. Quelles sont deux caractéristiques du protocole IP ? (Choisissez deux propositions.)
+
+Fonctionne indépendamment des supports réseau.
+Ne nécessite pas de connexion dédiée de bout en bout.
+Reconstitue dans le bon ordre les segments désordonnés côté destination.
+Retransmet les paquets en cas d’erreur.
+Garantit la remise des paquets.
+Explique:
+Le protocole Internet (IP) est un protocole sans connexion et au mieux. Cela signifie qu’IP ne nécessite aucune connexion de bout en bout et ne garantit pas la livraison des paquets. IP est également indépendant du support, ce qui signifie qu’il fonctionne indépendamment du support réseau transportant les paquets.
+
+57. Parmi les propositions suivantes, deux expliquent comment évaluer les modèles de flux de trafic et les types de trafic réseau à l’aide d’un analyseur de protocole. Lesquelles ? (Choisissez deux propositions.)
+
+Capturer uniquement le trafic WAN puisque le trafic web contribue le plus à la quantité de trafic sur un réseau
+Capturer uniquement le trafic des zones du réseau qui reçoivent la plus grande quantité de trafic, comme le data center
+Capturer le trafic pendant les périodes de pointe pour obtenir une représentation juste des différents types de trafic
+Capturer le trafic les weekends lorsque les employés n’utilisent pas le réseau
+Capturer le trafic sur plusieurs segments du réseau
+
+Explique: Les modèles de flux de trafic doivent être collectés pendant les heures de pointe pour obtenir une bonne représentation des différents types de trafic. La capture doit également être effectuée sur différents segments de réseau, car une partie du trafic sera locale vers un segment particulier.
+
+59. Quel serait l’ID d’interface d’une interface compatible IPv6 avec une adresse MAC de 1C-6F-65-C2-BD-F8 lorsque l’ID d’interface est généré à l’aide du processus EUI-64 ?
+
+1E6F:65FF:FEC2:BDF8
+0C6F:65FF:FEC2:BDF8
+C16F:65FF:FEC2:BDF8
+106F:65FF:FEC2:BDF8
+Explique: Pour dériver l’ID d’interface EUI-64 en utilisant l’adresse MAC 1C-6F-65-C2-BD-F8, trois étapes sont suivies.
+
+Modifiez le septième bit de l’adresse MAC d’un 0 binaire à un 1 binaire qui change l’hexadécimal C en un hexadécimal E.
+Insérez les chiffres hexadécimaux FFFE au milieu de l’adresse.
+Réécrivez l’adresse au format IPv6.
+Les trois étapes, une fois terminées, donnent l’ID d’interface de 1E6F:65FF:FEC2:BDF8.
+
+61. Un paquet client est reçu par un serveur. Le paquet a un numéro de port de destination de 67. Quel service le client demande-t-il ?
+
+
+FTP
+DHCP
+Telnet
+SSH
+
+64. Examinez l’illustration. Quelles deux adresses réseau peuvent être attribuées au réseau accueillant 10 hôtes ? Dans votre réponse, vous devez gaspiller le moins d’adresses possible, ne pas réutiliser des adresses déjà attribuées et rester dans la plage d’adresses 10.18.10.0/24. (Choisissez deux propositions.)
+
+65. Quelle caractéristique décrit l’antispyware ?
+
+applications qui protègent les terminaux contre l’infection par des logiciels malveillants
+un appareil réseau qui filtre l’accès et le trafic entrant dans un réseau
+logiciel sur un routeur qui filtre le trafic en fonction des adresses IP ou des applications
+un protocole de tunneling qui fournit aux utilisateurs distants un accès sécurisé au réseau d’une organisation
+
+66. Quelles sont les trois normes couramment suivies pour la construction et l’installation de câblage? (Choisissez trois réponses.)
+
+brochage
+longueur des câbles
+couleur du connecteur
+types de connecteurs
+coût par mètre (pied)
+résistance à la traction de l’isolant en plastique
+
+69. Un administrateur réseau remarque qu’un câblage Ethernet nouvellement installé transporte des signaux de données déformés et altérés. Le nouveau câblage a été installé dans le plafond près des éclairages fluorescents et de l’équipement électrique. Quels facteurs peuvent interférer avec le câblage en cuivre et provoquer une distorsion des signaux et une corruption des données ? (Choisissez deux réponses.)
+EMI
+Interférences
+RFI​
+Longueur étendue du câblage
+Atténuation du signal
+
+70. Quel service est fourni par DNS ?
+
+permet de transférer des données entre un client et un serveur.
+Utilise le cryptage pour sécuriser l’échange de texte, d’images graphiques, de sons et de vidéos sur le Web.
+Traduit des noms de domaines (par exemple, cisco.com) en adresses IP
+Ensemble de règles permettant d’échanger du texte, des graphiques, des sons, des vidéos et autres fichiers multimédia sur le web.
+
+72. Quelles sont les deux solutions de sécurité les plus susceptibles d’être utilisées uniquement dans un environnement d’entreprise ? (Choisissez deux réponses.)
+
+antispyware
+réseaux privés virtuels
+systèmes de prévention des intrusions
+mots de passe forts
+logiciel antivirus
+
+74. Quelle caractéristique décrit un virus?
+
+logiciel sur un routeur qui filtre le trafic en fonction des adresses IP ou des applications
+un protocole de tunnel qui fournit aux utilisateurs distants un accès sécurisé au réseau d’une organisation
+un périphérique réseau qui filtre l’accès et le trafic entrant dans un réseau
+logiciel qui identifie les menaces qui se propagent rapidement
+
+76. Un administrateur réseau ajoute un nouveau réseau local à une filiale. Le nouveau réseau local doit prendre en charge 200 périphériques connectés. Quel est le plus petit masque réseau que l’administrateur réseau peut utiliser pour le nouveau réseau?
+
+77. Qu’est-ce qu’une fonction de la couche de liaison de données?
+
+fournit des données entre deux applications
+fournit une livraison de bout en bout de données entre les hôtes
+prévoit l’échange de trames sur un média local commun
+fournit la mise en forme des données
+
+78. Un hôte tente d’envoyer un paquet à un périphérique sur un segment du réseau local distant, mais il n’y a actuellement aucun mappage dans son cache ARP. Comment le périphérique obtient-il une adresse MAC de destination ?
+
+Il envoie la trame avec une adresse MAC de diffusion.
+Il envoie une requête au serveur DNS pour l’adresse MAC de destination.
+Il envoie une requête ARP pour l’adresse MAC de la passerelle par défaut.
+Il envoie la trame et utilise sa propre adresse MAC comme destination.
+Il envoie une requête ARP pour l’adresse MAC du périphérique de destination.
+
+82. Associez les affirmations suivantes aux modèles de réseau correspondants. (Les options ne sont pas toutes utilisées.)
+
+83. Examinez l’illustration. Si Hôte1 doit transférer un fichier au serveur, quelles couches du modèle TCP/IP faut-il utiliser ?
+
+
+Uniquement les couches application, Internet et accès réseau
+Uniquement les couches application, transport, réseau, liaison de données et physiques
+Uniquement les couches d’accès réseau
+Couches application, transport, Internet et accès réseau.
+Uniquement les couches application et Internet
+Couches application, session, transport, réseau, liaison de données et physiques
+
+Explique: Le modèle TCP/IP contient les couches application, transport, Internet et accès réseau. Un transfert de fichier utilise le protocole de couche application FTP. Les données se déplaceraient de la couche d’application à travers toutes les couches du modèle et à travers le réseau vers le serveur de fichiers.
+
+86. Associez les descriptions aux composants d’adressage IPv6 correspondants. (Les options ne doivent pas être toutes utilisées.)
+
+
+Cette partie de l’adresse est l’équivalent de la partie hôte d’une adresse IPv4.	ID d’interface
+Cette partie réseau de l’adresse est attribuée par le fournisseur d’accès Internet.	réfixe de routage global
+Cette partie de l’adresse est utilisée par une entreprise pour identifier les sous-réseaux.	ID de sous-réseau
+
+88. Quel service est fourni par FTP ?
+
+Un ensemble de règles de base pour l’échange de texte, d’images graphiques, de sons, de vidéos et d’autres fichiers multimédias sur le Web.
+Une application qui permet de discuter en temps réel entre utilisateurs distants.
+Permet les transferts de données entre un client et un serveur de fichiers.
+Utilise le cryptage pour sécuriser l’échange de texte, d’images graphiques, de sons et de vidéos sur le Web.
+
+90. Quels sont les deux déclarations qui décrivent avec précision un avantage ou un inconvénient lors du déploiement de la NAT pour IPv4 dans un réseau ? (Choisissez deux réponses.)
+
+NAT introduit des problèmes pour certaines applications nécessitant une connectivité de bout en bout.
+NAT fournit une solution pour ralentir l’épuisement des adresses IPv4.
+Le NAT aura un impact négatif sur les performances des commutateurs.
+NAT améliore le traitement des paquets.
+NAT permet aux tables de routage d’inclure plus d’informations.
+NAT ajoute une capacité d’authentification à IPv4.
+
+
+Explique: La traduction d’adresses réseau (NAT) est une technologie qui est implémentée dans les réseaux IPv4. Une application de NAT consiste à utiliser des adresses IP privées à l’intérieur d’un réseau et à utiliser NAT pour partager quelques adresses IP publiques pour de nombreux hôtes internes. De cette façon, il fournit une solution pour ralentir l’épuisement des adresses IPv4. Cependant, étant donné que NAT masque les adresses IP réelles utilisées par les périphériques finaux, cela peut entraîner des problèmes pour certaines applications nécessitant une connectivité de bout en bout.
+
+91. Un utilisateur tente sans succès d’accéder à l’adresse http://www.cisco.com/. Quelles sont les deux valeurs de configuration à définir sur l’hôte pour autoriser cet accès ? (Choisissez deux propositions.)
+
+
+Adresse MAC d’origine
+Serveur DNS
+Numéro du port source
+Serveur HTTP
+Passerelle par défaut
+
+92. Quel service est fourni par DHCP?
+
+Une application qui permet les discussions en ligne en temps réel entre les utilisateurs distants.
+Permet l’accès à distance aux périphériques et serveurs réseau.
+Utilise le chiffrement pour fournir un accès distant sécurisé aux périphériques et serveurs réseau.
+Affecte dynamiquement des adresses IP aux périphériques terminaux et intermédiaires.
+Abonnez-vous à CCNA Réponses - Questions et réponses aux Examens!
+Recevez toute l’actualité de CCNA Réponses - Questions et réponses aux Examens, ses dernières publications et plus encore, directement dans votre boîte de réception.
+
+
+J'accepte que mes données personnelles soient utilisées pour me proposer de la publicité basée sur les centres d'intérêt, comme indiqué dans l'avis de confidentialité.
+Website
+Votre e-mail...
+S’abonner
+
+94. Quelle caractéristique décrit un logiciel publicitaire ?
+
+un appareil réseau qui filtre l’accès et le trafic entrant dans un réseau
+logiciel installé sur l’appareil de l’utilisateur et collectant des informations sur l’utilisateur
+l’utilisation d’identifiants volés pour accéder à des données privées
+une attaque qui ralentit ou bloque un appareil ou un service réseau
+
+95. Pourquoi un commutateur de couche 2 nécessite-t-il une adresse IP ?
+Pour permettre au commutateur d’être géré à distance
+Pour permettre au commutateur d’envoyer des trames de diffusion vers des PC connectés
+Pour permettre au commutateur de fonctionner en tant que passerelle par défaut
+Pour permettre au commutateur de recevoir des trames provenant de PC connectés
+
+Explique: Un commutateur, en tant que périphérique de couche 2, n’a pas besoin d’une adresse IP pour transmettre des trames aux périphériques connectés. Cependant, lorsqu’un commutateur est accessible à distance via le réseau, il doit avoir une adresse de couche 3. L’adresse IP doit être appliquée à une interface virtuelle plutôt qu’à une interface physique. Les routeurs, et non les commutateurs, fonctionnent comme des passerelles par défaut.
+
+98. Quelle est l’une des principales caractéristiques de la couche de liaison de données?
+
+Il convertit un flux de bits de données en un code prédéfini.
+Il empêche le protocole de couche supérieure de connaître le support physique à utiliser dans la communication.
+Il accepte les paquets de la couche 3 et décide du chemin par lequel le paquet doit être transmis à un réseau distant.
+La couche physique doit générer les signaux électriques, optiques ou sans fil qui représentent le 1 et le 0 sur le support.
+
+115. Quelles sont les deux méthodes les plus efficaces pour la protection contre les programmes malveillants ? (Choisissez deux réponses.)
+
+Installer et mettre à jour un logiciel antivirus
+Implémenter RAID
+Implémenter des mots de passe forts
+Implémenter des pare-feu réseau
+Implémenter un VPN
+Mettre à jour le système d’exploitation et d’autres logiciels d’application
+Explique: Un spécialiste de la cybersécurité doit connaître les technologies et les mesures utilisées comme contre-mesures pour protéger l’organisation contre les menaces et les vulnérabilités.
+
+116. Associez les protocoles d’application aux protocoles de transport corrects.
+
+122. Quel masque de sous-réseau faut-il utiliser si un réseau IPv4 comporte 40 terminaux nécessitant des adresses IP et que l’on veut éviter de gaspiller l’espace d’adressage ?
+
+125. Reportez-vous à l’illustration. Quel protocole était responsable de la construction de la table qui est illustrée?
+
+
+
+
+DHCP
+ICMP
+DNS
+ARP
+Abonnez-vous à CCNA Réponses - Questions et réponses aux Examens!
+Recevez toute l’actualité de CCNA Réponses - Questions et réponses aux Examens, ses dernières publications et plus encore, directement dans votre boîte de réception.
+
+
+J'accepte que mes données personnelles soient utilisées pour me proposer de la publicité basée sur les centres d'intérêt, comme indiqué dans l'avis de confidentialité.
+Website
+Votre e-mail...
+S’abonner
+
+127. Faites correspondre chaque type de champ de trame à sa fonction. (Les options ne sont pas toutes utilisées.)
+
+131. Au cours du processus de transfert du trafic, que fait le routeur immédiatement après avoir fait correspondre l’adresse IP de destination à un réseau dans une entrée de table de routage connectée directement ?
+
+Ignorer le trafic après avoir consulté la table de routage
+Rechercher l’adresse de tronçon suivant pour le paquet
+Commuter le paquet vers l’interface directement connectée
+Analyser l’adresse IP de destination
+
+132. Quelles sont les trois parties d’une adresse de monodiffusion globale IPv6 ? (Choisissez trois réponses.)
+
+ID de sous-réseau
+masque de sous-réseau
+adresse de diffusion
+préfixe de routage global
+ID d’interface
+
+133. Quelle couche du modèle TCP/IP fournit un chemin pour transférer des messages via un interréseau ?
+
+application
+transport
+accès réseau
+internet
+
+Explique: La couche réseau du modèle OSI correspond directement à la couche Internet du modèle TCP/IP et est utilisée pour décrire les protocoles qui adressent et acheminent les messages via un interréseau.
+
+
+
+======================================
+
+141. Un paquet client est reçu par un serveur. Le paquet a un numéro de port de destination de 53. Quel service le client demande-t-il ?
+
+DNS
+NetBIOS (NetBT)
+POP3
+IMAP</script>
+  <script>
+let DATA=[];
+const ANSWER_KEY = {"5": ["a demander a une source de reduire la vitesse a laquelle elle transmet les donnees"], "8": ["logiciel ou code malveillant s’executant sur un peripherique final", "logiciel ou code malveillant s'executant sur un peripherique final"], "12": ["il decremente la valeur du champ ttl de 1 et si le resultat est 0, il rejette le paquet et envoie un message « time exceeded » a l’hote source.", "il decremente la valeur du champ ttl de 1 et si le resultat est 0, il rejette le paquet et envoie un message « time exceeded » a l'hote source."], "13": ["utilise le cryptage pour securiser l’echange de texte, d’images graphiques, de sons et de videos sur le web.", "utilise le chiffrement pour securiser l’echange de texte, d’images graphiques, de sons et de videos sur le web."], "19": ["csma/ca"], "20": ["tous les peripheriques d’un segment ont acces aux donnees transitant par le support reseau.", "suite a la detection d’une collision, les hotes peuvent tenter de reprendre leur transmission apres un delai aleatoire.", "un peripherique est a l’ecoute du support et attend qu’il ne soit plus occupe pour pouvoir transmettre ses donnees."], "21": ["champ sequence de controle de trame"], "22": ["zigbee"], "23": ["la longueur detorsadee de chaque fil est trop longue."], "24": ["zone de couverture", "perturbation", "securite"], "25": ["255.255.255.128"], "26": ["255.255.255.224"], "29": ["les performances de reference du reseau"], "30": ["ipconfig", "ping", "nslookup"], "31": ["dns"], "32": ["nslookup"], "34": ["les adresses ip de destination d’un en-tete de paquet restent les memes tout au long du chemin vers un hote cible.", "les adresses mac source et de destination ont une signification locale et changent chaque fois qu’une trame passe d’un reseau local a un autre."], "36": ["l’entreprise ameliore les capacites de son reseau sans investissement supplementaire dans une infrastructure, du personnel ou des logiciels."], "37": ["si un hote est pret a envoyer un paquet a un peripherique de destination locale et qu’il dispose de l’adresse ip mais pas l’adresse mac de la destination, il genere une diffusion arp.", "si le peripherique qui recoit une requete arp dispose d’une adresse ipv4 de destination, il renvoie une reponse arp."], "38": ["application", "presentation", "session"], "39": ["supprimer l’en-tete ethernet et configurer un nouvel en-tete de couche 2 avant de l’envoyer a s0/0/0"], "40": ["une application qui permet les discussions en ligne en temps reel entre les utilisateurs distants."], "41": ["netstat -r", "route print"], "42": ["127.0.0.1", "240.2.6.255", "198.133.219.2", "169.254.1.5"], "43": ["un etudiant a deux fenetres de navigateur web ouvertes pour acceder a deux sites web. la couche transport s’assure que la page web appropriee est envoyee vers la fenetre de navigateur appropriee."], "44": ["perte de puissance du signal a mesure que la distance augmente"], "45": ["l’hote ne peut pas communiquer avec les hotes situes sur d’autres reseaux."], "46": ["ver"], "47": ["les interfaces de routeur activees ipv6 commencent a envoyer des messages d’annonces de routeur icmpv6."], "49": ["qualite de service", "tolerance aux pannes", "securite"], "50": ["autorisation"], "51": ["l’administrateur doit d’abord passer en mode d’execution privilegie avant d’executer la commande."], "52": ["le codage des messages", "les options de remise du message", "la taille du message"], "53": ["resiliation abusive", "cable ou connecteurs de mauvaise qualite"], "54": ["pop", "dns"], "55": ["fonctionne independamment des supports reseau.", "ne necessite pas de connexion dediee de bout en bout."], "56": ["192.168.1.64/26"], "57": ["capturer le trafic pendant les periodes de pointe pour obtenir une representation juste des differents types de trafic", "capturer le trafic sur plusieurs segments du reseau"], "58": ["il existe 4 sauts entre ce peripherique et le peripherique situe a l’adresse 192.168.100.1.", "une connectivite est etablie entre ce peripherique et le peripherique situe a l’adresse 192.168.100.1."], "59": ["1e6f:65ff:fec2:bdf8"], "60": ["tous les routeurs ipv6 configures sur la liaison locale"], "61": ["il doit envoyer un message de sollicitation de voisin icmpv6 pour s’assurer que l’adresse n’est pas deja utilisee sur le reseau."], "62": ["reconnaissance"], "63": ["le contenu du fichier de configuration enregistre dans la memoire vive non volatile"], "65": ["255.255.255.240"], "66": ["brochage", "longueur des cables", "types de connecteurs"], "67": ["rj-45"], "68": ["enrouler les brins en helice pour former des paires torsadees"], "69": ["emi", "rfi​", "rfi"], "70": ["traduit des noms de domaines (par exemple, cisco.com) en adresses ip"], "71": ["uniquement les hotes b, c et le routeur r1"], "72": ["diriger les paquets de donnees vers les hotes de destination sur d’autres reseaux", "fournir des peripheriques finaux dotes d’un identificateur de reseau unique"], "73": ["le champ duree de vie d’ipv4 a ete remplace par le champ limite de nombre de sauts dans ipv6.", "le nom du champ adresse source d’ipv4 est conserve dans ipv6."], "75": ["conference audio, transactions financieres, page web"], "76": ["255.255.255.0"], "77": ["prevoit l’echange de trames sur un media local commun"], "78": ["il envoie une requete arp pour l’adresse mac de la passerelle par defaut."], "81": ["les messages sont stockes sur les serveurs de messagerie jusqu’a ce qu’ils soient manuellement supprimes sur le client de messagerie."], "83": ["couches application, transport, internet et acces reseau."], "84": ["tracert"], "85": ["fe80::/10"], "87": ["ssh"], "88": ["place les informations dans la trame qui indique le protocole de couche reseau encapsule pour la trame.", "permet a ipv4 et ipv6 d’utiliser le meme support physique"], "89": ["la numerotation des ports", "l’utilisation de sommes de controle"], "90": ["255.255.255.192"], "91": ["serveur dns", "passerelle par defaut"], "92": ["affecte dynamiquement des adresses ip aux peripheriques terminaux et intermediaires."], "93": ["256"], "94": ["le suivi du flux de donnees se fait selon le numero de port source utilise par chaque application."], "95": ["pour permettre au commutateur d’etre gere a distance"], "96": ["cheval de troie"], "98": ["il empeche le protocole de couche superieure de connaitre le support physique a utiliser dans la communication."], "99": ["adresse mac"], "100": ["des regles de securite sont appliquees a la passerelle par defaut, ce qui l’empeche de traiter les requetes ping."], "101": ["adresse ip: 192.168.10.38 masque de sous-reseau: 255.255.255.248, passerelle par defaut: 192.168.10.33"], "102": ["la fibre optique fournit une capacite de donnees plus elevee mais est plus couteuse que le cablage en cuivre.", "le cablage a fibres optiques necessite une expertise differente en matiere de terminaison et d’epissage de ce que necessite le cablage en cuivre."]}; let score=0, answered=0; let SHUFFLE_Q=false, SHUFFLE_A=false;
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function getSettings(){SHUFFLE_Q=document.getElementById('shufQ').checked; SHUFFLE_A=document.getElementById('shufA').checked;}
+function sanitizeLine(s){return s.replace(/\s+/g,' ').trim();}
+function isJunk(line){const l=line.toLowerCase();return !l||l.startsWith('abonnez')||l.includes('website')||l.includes("j'accepte")||l.includes('ccna 1 itn');}
+function parseSeed(txt){
+  const lines = txt.split(/\r?\n/); const items=[]; let q=null;
+  for(let raw of lines){
+    let line=raw.trim(); if(isJunk(line)) continue;
+    const m=line.match(/^(\d+)\.\s*(.*)$/);
+    if(m){ if(q) items.push(q); q={id:parseInt(m[1]), question:sanitizeLine(m[2]), options:[], explanation:'', type:'single'}; if(/(Choisissez deux|trois|plusieurs)/i.test(q.question)) q.type='multi'; continue; }
+    if(!q) continue;
+    if(/^explique|^explication/i.test(line)){ q.explanation += (q.explanation?'\n':'') + line; continue; }
+    if(!line) continue;
+    // options: heuristique simple
+    if(!/^ccna|^i\d|^\d{6,}$|^exam|^itin/i.test(line)) q.options.push(line);
+  }
+  if(q) items.push(q);
+  return items.filter(x=>x.question && (x.options.length>0 || x.explanation));
+}
+function render(){
+  getSettings(); score=0; answered=0;
+  const root=document.getElementById('qroot'); root.innerHTML='';
+  let list=DATA.slice(); if(SHUFFLE_Q) shuffle(list);
+  list.forEach((q,idx)=>{
+    const card=document.createElement('div'); card.className='q';
+    const title=document.createElement('div'); title.className='qid'; title.textContent='Question #'+q.id+' '+(q.type==='multi'?'(choix multiples)':'');
+    const text=document.createElement('div'); text.className='qtext'; text.textContent=q.question;
+    card.appendChild(title); card.appendChild(text);
+    if(q.options && q.options.length){
+      const order=q.options.map((_,i)=>i); if(SHUFFLE_A) shuffle(order);
+      order.forEach(i=>{
+        const label=document.createElement('label'); label.className='opt';
+        const input=document.createElement('input'); input.type=(q.type==='multi')?'checkbox':'radio'; input.name='q_'+idx;
+        label.appendChild(input); const span=document.createElement('span'); span.textContent=q.options[i]; label.appendChild(span);
+        card.appendChild(label);
+      });
+    }
+    const ctrl=document.createElement('div'); ctrl.className='controls';
+    const check=document.createElement('button'); check.textContent='Valider';
+    const reveal=document.createElement('button'); reveal.textContent='Voir explication'; reveal.className='secondary';
+    const res=document.createElement('div'); res.className='res';
+    const exp=document.createElement('div'); exp.className='exp'; exp.textContent=q.explanation||'(Pas d’explication fournie)';
+    check.addEventListener('click',()=>{ 
+  if(card.dataset.done==='1') return; 
+  card.dataset.done='1'; 
+  answered+=1; 
+  // Highlight correction if available
+  const key = ANSWER_KEY[String(q.id)] || null;
+  if(key){
+    const labels = card.querySelectorAll('label.opt');
+    labels.forEach(l=>{
+      const txt = l.querySelector('span').textContent.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim().toLowerCase();
+      if(key.includes(txt)){
+        l.style.outline = '2px solid #10b981';
+        l.style.borderColor = '#10b981';
+        const badge=document.createElement('span'); badge.textContent='  ✅ correction'; badge.style.marginLeft='6px';
+        l.appendChild(badge);
+      }
+    });
+  }
+  res.textContent='Correction affichée (si disponible) + explication ci‑dessous.'; 
+  exp.style.display='block'; 
+  updateScore(); 
+});
+    reveal.addEventListener('click',()=>{ exp.style.display = exp.style.display==='none'?'block':'none'; });
+    ctrl.appendChild(check); ctrl.appendChild(reveal);
+    card.appendChild(ctrl); card.appendChild(res); card.appendChild(exp);
+    root.appendChild(card);
+  });
+  updateScore();
+}
+function updateScore(){ document.getElementById('score').textContent='Score: '+score+' / '+DATA.length; document.getElementById('progress').textContent='Répondu: '+answered+' / '+DATA.length; }
+document.addEventListener('DOMContentLoaded',()=>{
+  DATA=parseSeed(document.getElementById('seed').textContent);
+  document.getElementById('shufQ').addEventListener('change',render);
+  document.getElementById('shufA').addEventListener('change',render);
+  document.getElementById('rerender').addEventListener('click',render);
+  render();
+});
+  </script>
+</div>
+</body>
+</html>
